@@ -7,6 +7,7 @@
 | id             | integer   |not null, primary key |
 | username       | string    |   not null           |
 | email          | string    |   not null, unique   |
+| profileImageUrl| string    |   not null, unique   |
 | hashedPassword | string    |   not null           |
 | createdAt      | datetime  |   not null           |
 | updatedAt      | datetime  |   not null           |
