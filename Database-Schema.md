@@ -18,7 +18,7 @@
 | Column Name    | Data Type | Details              |
 | -----------    |-----------|-----------           |
 | id             | integer   |not null, primary key |
-| url            | string    |   not null           |
+| url            | string    |   not null, uniq     |
 | title          | string    |   not null           |
 | description    | string    |   not null           |
 | userId         | integer   |not null, foreign key |
