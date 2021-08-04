@@ -12,6 +12,6 @@ Black Adjacent - #17252A
 
 ## Font(s):
 
-Headers:
+Headers: Montserrat
 
-Body:
+Body: Source Sans Pro
