@@ -1,5 +1,5 @@
 ## Colors:
-White - #FEFFFF
+White - #DEF2F1
 
 Green # 1 - #DEF2F1
 
